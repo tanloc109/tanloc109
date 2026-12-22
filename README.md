@@ -7,7 +7,7 @@ I work at Axon Active on a multi-tenant loyalty and gift-card SaaS for retail an
 ### What I work on
 - **Java microservices** with Quarkus, Kafka, PostgreSQL and Redis
 - **Web frontends** in Vue 3 and React
-- **A Shopify loyalty app**: pay with points at checkout and in-store POS
+- **A Shopify loyalty plugin** that brings the full loyalty program into merchants' online stores and in-store POS
 - **Apple Wallet and Google Wallet** loyalty cards
 - **Releases** on AWS with Kubernetes, Terraform and GitHub Actions
 
